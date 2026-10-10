@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# iCloud-linked IO (created by scripts/link_icloud_data.sh)
+Output_land
+analysis_land
+output
+analysis
+Output_house
+analysis_house
+
+*.csv
+*.png
+*.xlsx
